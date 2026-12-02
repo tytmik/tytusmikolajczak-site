@@ -12,7 +12,7 @@ sections:
       title: 'Professional appointments and education'
       username: me
     design:
-      date_format: 'January 2006'
+      date_format: '2006'
       is_education_first: false
 
   - block: markdown
@@ -37,9 +37,9 @@ sections:
     content:
       title: 'Publications'
       text: |-
-        - “Middle Assyrian Laws, Tablet A: Laws Concerning Women” \[in Polish\], *Czasopismo Prawno-Historyczne* 75 (2023): 9–42 (Polish translation of the Middle Assyrian Laws).
-        - “Laws of Lipit-Ishtar” \[in Polish\], *Czasopismo Prawno-Historyczne* 74, no. 2 (2022): 37–57 (Polish translation of the Laws of Lipit-Ishtar).
-        - “The Laws of Ur-Namma” \[in Polish\], *Czasopismo Prawno-Historyczne* 73, no. 2 (2021): 9–33 (Polish translation of the Laws of Ur-Namma).
+        - “Middle Assyrian Laws, Tablet A: Laws Concerning Women” (in Polish), *Czasopismo Prawno-Historyczne* 75 (2023): 9–42 (Polish translation of the Middle Assyrian Laws).
+        - “Laws of Lipit-Ishtar” (in Polish), *Czasopismo Prawno-Historyczne* 74, no. 2 (2022): 37–57 (Polish translation of the Laws of Lipit-Ishtar).
+        - “The Laws of Ur-Namma” (in Polish), *Czasopismo Prawno-Historyczne* 73, no. 2 (2021): 9–33 (Polish translation of the Laws of Ur-Namma).
         - “Rediscovering Ancient Persia: The Oriental Institute Achemenet Project,” *News & Notes* 223 (Autumn 2014): 12–13.
         - Review of *Der Achämenidenhof*, edited by Bruno Jacobs and Robert Rollinger, *Journal of Near Eastern Studies* 72 (2013): 279–284.
         - Review of *Elam and Persia*, edited by Javier Álvarez-Mon and Mark B. Garrison, *Journal of Near Eastern Studies* 72 (2013): 284–289.
@@ -48,9 +48,9 @@ sections:
         - “The Egyptian Influence on the Persian Winged-Circle,” in *Third Central European Conference of Young Egyptologists. Egypt 2004: Perspectives of Research, Warsaw 12–14 May 2004*, ed. J. Popielska-Grzybowska, O. Białostocka and J. Iwaszczuk (Pułtusk: Institute of Anthropology and Archaeology, 2009), 125–128, figs. 78–81.
         - Review of Bruce Lincoln, *Religion, Empire, and Torture: The Case of Achaemenian Persia*, *Bryn Mawr Classical Review* 2008.05.16.
         - Review of Marek Olbrycht, *Alexander the Great and the Iranian World*, *Bryn Mawr Classical Review* 2006.03.41.
-        - “Some Remarks about the Transformation in Official Religion between Cyrus II and Darius I” \[in Polish\], *Przegląd Religioznawczy* 2 (220) (2006): 23–35.
-        - “The Iranian Religion of Artaxerxes II (State of Research)” \[in Polish\], *Przegląd Religioznawczy* 3 (217) (2005): 25–37.
-        - With Aleksandra Hallmann, “Frankincense and Myrrh in the Ancient Near East” \[in Polish\], *Aromaterapia*, December 2005, 12–17.
+        - “Some Remarks about the Transformation in Official Religion between Cyrus II and Darius I” (in Polish), *Przegląd Religioznawczy* 2 (220) (2006): 23–35.
+        - “The Iranian Religion of Artaxerxes II (State of Research)” (in Polish), *Przegląd Religioznawczy* 3 (217) (2005): 25–37.
+        - With Aleksandra Hallmann, “Frankincense and Myrrh in the Ancient Near East” (in Polish), *Aromaterapia*, December 2005, 12–17.
 
         Current lists: [ORCID](https://orcid.org/0000-0003-0732-0042) and [Academia.edu](https://amu.academia.edu/TytusMikolajczak).
     design:
@@ -124,7 +124,7 @@ sections:
     content:
       title: 'Outreach and press'
       text: |-
-        - “Iranian Heritage: History on Sale” \[in Polish\], *Wiedza i Życie*, March 2008 (on the Persepolis Fortification Tablets).
+        - “Iranian Heritage: History on Sale” (in Polish), *Wiedza i Życie*, March 2008 (on the Persepolis Fortification Tablets).
         - Nearly 50 articles on Near Eastern history and archaeology for the educational website of Polish Radio (2004–2009).
         - The workshop “Essential Graphic Design for Students of the Ancient Near East” was covered in Elizabeth Station, “Back and to the Future: Digital Tools Transform the Study of Ancient Civilizations,” *Tableau: The Division of the Humanities at the University of Chicago*, Spring 2014, 4–5.
     design:
