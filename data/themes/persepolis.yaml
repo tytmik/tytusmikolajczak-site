@@ -1,0 +1,41 @@
+# Custom dark theme pack in the author's palette (purples, magentas, crimsons, oranges)
+hugoblox:
+  meta:
+    format: "hugoblox-theme@1"
+    name: "Persepolis"
+    vendor: "tytmik"
+    version: "1.0.0"
+    license: "MIT"
+    description: "Dark violet with orange and pink accents"
+
+  type: "dual"
+
+  dark:
+    colors:
+      primary: "#ff9933"   # light orange
+      secondary: "#be63b7" # pink
+      neutral: "#554b54"   # dark purple-gray
+    surfaces:
+      background: "#0a0010" # dark violet
+      foreground: "#f1e6ee"
+      header:
+        background: "#10000b" # dark crimson
+        foreground: "#f1e6ee"
+      footer:
+        background: "#190024" # violet
+        foreground: "#d9c8d6"
+
+  light:
+    colors:
+      primary: "#9c4008"
+      secondary: "#702963"
+      neutral: "#554b54"
+    surfaces:
+      background: "#fbf7fa"
+      foreground: "#21001f"
+      header:
+        background: "#f1e6ee"
+        foreground: "#21001f"
+      footer:
+        background: "#f1e6ee"
+        foreground: "#21001f"
