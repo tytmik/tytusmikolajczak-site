@@ -13,18 +13,13 @@ sections:
         about: 'About'
         education: 'Education'
         interests: 'Research interests'
+      publications:
+        title: 'Publications'
+        text: 'A full list of publications is on [ORCID](https://orcid.org/0000-0003-0732-0042) and [Academia.edu](https://amu.academia.edu/TytusMikolajczak).'
     design:
       name:
         size: md
       avatar:
         size: small
         shape: circle
-  - block: markdown
-    content:
-      title: 'Publications'
-      subtitle: ''
-      text: |-
-        A full list of publications is on [ORCID](https://orcid.org/0000-0003-0732-0042) and [Academia.edu](https://amu.academia.edu/TytusMikolajczak).
-    design:
-      columns: '1'
 ---
