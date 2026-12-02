@@ -14,6 +14,8 @@ sections:
     design:
       date_format: '2006'
       is_education_first: false
+      spacing:
+        padding: ['4rem', '0', '1rem', '0']
 
   - block: markdown
     content:
@@ -43,4 +45,6 @@ sections:
         - Ancient Near Eastern Thought and Literature: Ancient Mesopotamian Literature, teaching assistant, autumn 2010.
     design:
       columns: '1'
+      spacing:
+        padding: ['1rem', '0', '4rem', '0']
 ---
