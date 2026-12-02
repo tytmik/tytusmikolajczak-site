@@ -116,7 +116,7 @@ hugoblox:
     # Copyright notice - supports {year}, {name}, {license} placeholders
     notice: "© {year} {name}"
     license:
-      type: cc # cc | custom
+      type: none # cc | custom | none (no license icons; the author, 2026-12-02)
       allow_derivatives: false
       share_alike: true
       allow_commercial: false
