@@ -125,6 +125,8 @@ jobs:
     - name: Setup Pages
       id: pages
       uses: actions/configure-pages@v5
+      # Lets the site build for review while Pages is turned off
+      continue-on-error: true
 
     - name: Build with Hugo
       env:
@@ -132,7 +134,7 @@ jobs:
         HUGO_BLOX_LICENSE: ${{ secrets.HUGO_BLOX_LICENSE }}
       run: |
         echo "Hugo Cache Dir: $(hugo config | grep cachedir)"
-        hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        hugo --minify --baseURL "${{ steps.pages.outputs.base_url || 'https://tytusmikolajczak.com' }}/"
 
     - name: Generate Pagefind search index (if applicable)
       run: |
