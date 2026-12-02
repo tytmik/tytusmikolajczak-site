@@ -2,3 +2,4 @@
 h1, h2 { color: #C9A3CB !important; }
 time, time span { color: #E39A5E !important; }
 time span { font-weight: 600; }
+.prose a, .prose a:visited { color: #E08AB5 !important; }
