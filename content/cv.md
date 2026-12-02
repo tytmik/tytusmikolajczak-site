@@ -17,24 +17,6 @@ sections:
 
   - block: markdown
     content:
-      title: 'Research interests'
-      text: |-
-        History, languages, religion, art history and material culture of the ancient Near East in the first millennium BCE, with a focus on Iran, including:
-
-        - the Persepolis Fortification Archive: accounting and administration;
-        - seals, sealings and material culture in Persepolis;
-        - Iranian nomads in the first millennium BCE.
-
-        Digital humanities: digital technologies in the study of the ancient world, including:
-
-        - digital reproduction of cuneiform texts and seals;
-        - design of cuneiform fonts;
-        - social network analysis and visualization in the study of ancient administration.
-    design:
-      columns: '1'
-
-  - block: markdown
-    content:
       title: 'Courses taught'
       text: |-
         **Adam Mickiewicz University, Poznań**
