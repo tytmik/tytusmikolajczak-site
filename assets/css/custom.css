@@ -1,0 +1,4 @@
+/* Plum & Ember accents (dark): plum headings, ember dates */
+h1, h2 { color: #C9A3CB !important; }
+time, time span { color: #E39A5E !important; }
+time span { font-weight: 600; }

@@ -1,5 +1,5 @@
 # Dark theme from the author's Plum & Ember design system ("Dim room" tokens).
-# Plum leads; rose is the second accent. Ember (orange) is not used, at the author's request.
+# Rose for links and icons, plum for headings and the header/footer band, ember only for dates (assets/css/custom.css).
 hugoblox:
   meta:
     format: "hugoblox-theme@1"
@@ -13,17 +13,17 @@ hugoblox:
 
   dark:
     colors:
-      primary: "#C9A3CB"   # plum (dark)
-      secondary: "#E08AB5" # rose (dark)
+      primary: "#E08AB5"   # rose (dark): links, icons, timeline
+      secondary: "#C9A3CB" # plum (dark)
       neutral: "#43354A"   # line (dark)
     surfaces:
       background: "#1C1220" # surface
       foreground: "#F2ECF0" # ink
       header:
-        background: "#261A2B" # surface-raised
+        background: "#4A2A58" # section (plum band)
         foreground: "#F2ECF0"
       footer:
-        background: "#261A2B"
+        background: "#4A2A58"
         foreground: "#C4B8C7" # ink-muted
 
   light:
