@@ -46,5 +46,5 @@ sections:
     design:
       columns: '1'
       spacing:
-        padding: ['1rem', '0', '4rem', '0']
+        padding: ['2.25rem', '0', '4rem', '0']
 ---
