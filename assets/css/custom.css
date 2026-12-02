@@ -1,5 +1,24 @@
-/* Plum & Ember accents (dark): plum headings, ember dates */
-h1, h2 { color: #C9A3CB !important; }
+/* Plum & Ember accents (dark) */
+/* Headings: plum, regular weight (Hind, Frutiger-like) */
+h1, h2 { color: #C9A3CB !important; font-weight: 400 !important; }
+h3.tracking-tight { font-weight: 400 !important; }
+/* Home page section headings (About, Education, Research interests): ember */
+h2.tracking-tight, h3.tracking-tight { color: #E39A5E !important; }
+/* Dates on the CV: ember */
 time, time span { color: #E39A5E !important; }
 time span { font-weight: 600; }
+/* Links in text: rose */
 .prose a, .prose a:visited { color: #E08AB5 !important; }
+/* University page link as a card */
+a[href*="historia.amu.edu.pl"] {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  margin-top: 0.25rem;
+  background: #261A2B;
+  border: 1px solid #43354A;
+  border-radius: 8px;
+  color: #E08AB5 !important;
+  text-decoration: none !important;
+  transition: border-color 0.2s, background 0.2s;
+}
+a[href*="historia.amu.edu.pl"]:hover { border-color: #E08AB5; background: #2E2134; }

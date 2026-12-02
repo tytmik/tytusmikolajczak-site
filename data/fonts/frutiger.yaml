@@ -15,7 +15,7 @@ hugoblox:
     code: "Source Code Pro"
 
   weights:
-    heading: [500, 600]
+    heading: [400, 600]
     body: [400, 600]
     code: [400]
 
