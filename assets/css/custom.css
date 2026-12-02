@@ -22,3 +22,5 @@ a[href*="historia.amu.edu.pl"] {
   transition: border-color 0.2s, background 0.2s;
 }
 a[href*="historia.amu.edu.pl"]:hover { border-color: #E08AB5; background: #2E2134; }
+/* Markdown block titles (e.g. Courses taught, Publications): plum, regular */
+div.mb-6.text-3xl.font-bold { color: #C9A3CB !important; font-weight: 400 !important; }
