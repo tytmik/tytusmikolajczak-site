@@ -47,13 +47,6 @@ education:
     year: "2010"
     summary: |
       Thesis: “Seals on Journal and Account Tablets in the Persepolis Fortification Archive.”
-  - degree: MA, History
-    institution: University of Gdańsk
-    year: "1996–2002"
-    start: 1996-10-01
-    end: 2002-06-30
-    summary: |
-      Thesis: “The Survey of Conflicts between Rome and Parthia (1st Century BC – 3rd Century AD).”
 
 experience:
   - role: Assistant professor
@@ -81,71 +74,3 @@ experience:
     start: 2005-09-01
     end: 2007-06-30
 
-languages:
-  - name: Akkadian
-    level: 5
-    label: Ancient (reading)
-  - name: Elamite
-    level: 5
-    label: Ancient (reading)
-  - name: Sumerian
-    level: 4
-    label: Ancient (reading)
-  - name: Old Persian
-    level: 4
-    label: Ancient (reading)
-  - name: Aramaic
-    level: 3
-    label: Ancient (reading)
-  - name: Polish
-    level: 5
-    label: Native
-  - name: English
-    level: 5
-    label: Fluent
-  - name: French
-    level: 3
-    label: Reading
-  - name: German
-    level: 3
-    label: Reading
-  - name: Russian
-    level: 2
-    label: Basic reading
-
-awards:
-  - title: Fellowship for Excellence in Persian Studies
-    awarder: Roshan Cultural Heritage Institute
-    date: "2016-09-01"
-    summary: 2016–2017.
-  - title: Oppenheim Dissertation Completion Fellowship
-    awarder: Department of Near Eastern Languages and Civilizations, University of Chicago
-    date: "2015-09-01"
-    summary: 2015–2016.
-  - title: Elahé Omidyar Mir-Djalali Fellowship
-    awarder: Roshan Cultural Heritage Institute
-    date: "2014-09-01"
-    summary: 2014–2015, for participation in the Achemenet Project at the Oriental Institute.
-  - title: Graduate Student Innovation Fund Grant
-    awarder: University of Chicago
-    date: "2014-09-01"
-    summary: 2014–2015, for the workshop “Essential Graphic Design for NELC Students.”
-  - title: Oppenheim Fellowship
-    awarder: University of Chicago
-    date: "2013-09-01"
-    summary: 2013–2015.
-  - title: Oppenheim Conference Grants and Supplementary Fellowships
-    awarder: University of Chicago
-    date: "2011-06-01"
-    summary: Conference grants 2012–2016; supplementary fellowships, summers 2011 and 2012.
-  - title: University of Chicago Fellowship
-    awarder: University of Chicago
-    date: "2008-10-01"
-    summary: 2008–2013.
-  - title: Lanckoroński Foundation Fellowship
-    awarder: Lanckoroński Foundation, London
-    date: "2008-03-01"
-  - title: American-Polish Research Fellowship
-    awarder: Department of History, University of Notre Dame
-    date: "2006-09-01"
-    summary: 2006–2007.

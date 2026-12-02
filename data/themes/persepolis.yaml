@@ -1,41 +1,42 @@
-# Custom dark theme pack in the author's palette (purples, magentas, crimsons, oranges)
+# Dark theme from the author's Plum & Ember design system ("Dim room" tokens).
+# Plum leads; rose is the second accent. Ember (orange) is not used, at the author's request.
 hugoblox:
   meta:
     format: "hugoblox-theme@1"
-    name: "Persepolis"
+    name: "Plum & Ember (dark)"
     vendor: "tytmik"
-    version: "1.0.0"
+    version: "2.0.0"
     license: "MIT"
-    description: "Dark violet with orange and pink accents"
+    description: "Plum & Ember dim-room palette"
 
   type: "dual"
 
   dark:
     colors:
-      primary: "#ff9933"   # light orange
-      secondary: "#be63b7" # pink
-      neutral: "#554b54"   # dark purple-gray
+      primary: "#C9A3CB"   # plum (dark)
+      secondary: "#E08AB5" # rose (dark)
+      neutral: "#43354A"   # line (dark)
     surfaces:
-      background: "#0a0010" # dark violet
-      foreground: "#f1e6ee"
+      background: "#1C1220" # surface
+      foreground: "#F2ECF0" # ink
       header:
-        background: "#10000b" # dark crimson
-        foreground: "#f1e6ee"
+        background: "#261A2B" # surface-raised
+        foreground: "#F2ECF0"
       footer:
-        background: "#190024" # violet
-        foreground: "#d9c8d6"
+        background: "#261A2B"
+        foreground: "#C4B8C7" # ink-muted
 
   light:
     colors:
-      primary: "#9c4008"
-      secondary: "#702963"
-      neutral: "#554b54"
+      primary: "#5A315D"
+      secondary: "#8C2F5C"
+      neutral: "#55475A"
     surfaces:
-      background: "#fbf7fa"
-      foreground: "#21001f"
+      background: "#F8F6F4"
+      foreground: "#241628"
       header:
-        background: "#f1e6ee"
-        foreground: "#21001f"
+        background: "#EFE9EE"
+        foreground: "#241628"
       footer:
-        background: "#f1e6ee"
-        foreground: "#21001f"
+        background: "#EFE9EE"
+        foreground: "#241628"

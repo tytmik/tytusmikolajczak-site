@@ -1,0 +1,83 @@
+schema: hugoblox/author/v1
+slug: cv
+is_owner: false
+name:
+  display: Tytus Mikołajczak
+  given: Tytus
+  family: Mikołajczak
+postnominals:
+  - PhD
+role: Assyriologist and historian
+bio: |
+  Tytus Mikołajczak is an Assyriologist and historian of the ancient Near East in the first millennium BCE, with a focus on Iran.
+  Since 2018 Mikołajczak has been an assistant professor in the Ancient Near Eastern History Unit of the Faculty of History at Adam Mickiewicz University in Poznań.
+  From 2008 to 2018 Mikołajczak was a researcher on the Persepolis Fortification Archive Project at the Oriental Institute of the University of Chicago, where the PhD followed in 2018, with the dissertation “The Accounting Texts and Seals in the Persepolis Fortification Archive.”
+
+affiliations:
+  - name: Adam Mickiewicz University, Poznań
+    url: https://amu.edu.pl/
+
+links:
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-0732-0042
+    label: ORCID
+  - icon: academicons/academia
+    url: https://amu.academia.edu/TytusMikolajczak
+    label: Academia.edu
+
+interests:
+  - Persepolis Fortification Archive
+  - Achaemenid administration and accounting
+  - Seals and sealing practice
+  - Iranian nomads in the first millennium BCE
+  - Digital humanities
+
+education:
+  - degree: PhD, Near Eastern Languages and Civilizations
+    institution: University of Chicago
+    start: 2008-10-01
+    year: "2008–2018"
+    end: 2018-03-16
+    summary: |
+      Dissertation: “The Accounting Texts and Seals in the Persepolis Fortification Archive.”
+      Committee: Matthew W. Stolper (advisor), McGuire Gibson, Mark B. Garrison, Wouter F. M. Henkelman.
+  - degree: MA, Near Eastern Languages and Civilizations
+    institution: University of Chicago
+    end: 2010-06-01
+    year: "2010"
+    summary: |
+      Thesis: “Seals on Journal and Account Tablets in the Persepolis Fortification Archive.”
+  - degree: MA, History
+    institution: University of Gdańsk
+    year: "1996–2002"
+    start: 1996-10-01
+    end: 2002-06-30
+    summary: |
+      Thesis: “The Survey of Conflicts between Rome and Parthia (1st Century BC – 3rd Century AD).”
+
+experience:
+  - role: Assistant professor
+    org: Ancient Near Eastern History Unit, Faculty of History, Adam Mickiewicz University, Poznań
+    start: 2018-10-01
+  - role: Researcher
+    org: Achemenet Project, Oriental Institute, University of Chicago, and Musée du Louvre
+    start: 2014-01-01
+    end: 2015-12-31
+    summary: Financed by the Roshan Cultural Heritage Institute.
+  - role: Adjunct faculty
+    org: Columbia College Chicago
+    start: 2013-09-01
+    end: 2014-12-31
+  - role: Researcher
+    org: Persepolis Fortification Archive Project, Oriental Institute, University of Chicago
+    start: 2008-10-01
+    end: 2018-06-30
+  - role: History teacher
+    org: British International School, Gdańsk
+    start: 2007-09-01
+    end: 2008-06-30
+  - role: Research visitor
+    org: University of Notre Dame
+    start: 2005-09-01
+    end: 2007-06-30
+
